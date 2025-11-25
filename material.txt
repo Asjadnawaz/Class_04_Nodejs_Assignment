@@ -1,0 +1,13 @@
+Package FLags:  https://chatgpt.com/c/69243869-db4c-8323-8ecc-043d87a9b5f1
+
+https://nodejs.org/en/learn/getting-started/an-introduction-to-the-npm-package-manager
+
+
+
+
+File System:   https://nodejs.org/en/learn/manipulating-files/nodejs-file-stats
+
+https://chatgpt.com/c/69243da9-de90-8324-adf3-7f91d9e6f791
+
+
+
