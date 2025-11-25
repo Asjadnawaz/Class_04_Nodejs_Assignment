@@ -205,10 +205,10 @@ function createDocx(text, callback) {
   });
 }
 
-// --- Create Server ---
+
 const server = http.createServer((req, res) => {
 
-  // Serve HTML Form
+
   if (req.url === "/" && req.method === "GET") {
     const form = fs.readFileSync("./form.html", "utf-8");
     res.writeHead(200, { "Content-Type": "text/html" });
@@ -217,7 +217,7 @@ const server = http.createServer((req, res) => {
     );
   }
 
-  // Save Form Data
+
   if (req.url === "/save" && req.method === "POST") {
     let body = "";
     req.on("data", chunk => body += chunk);
